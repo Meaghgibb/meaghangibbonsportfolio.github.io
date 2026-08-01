@@ -1,0 +1,53 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+<title>Customize my page</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="back-link" href="../../index.html#projects">← Back to Portfolio</a>
+<h1 id="greeting">Hello User!</h1>
+<p id="message">Welcome to my interactive website. </p>
+
+<hr>
+
+<h2>Customize the Page</h2>
+
+<label for="namebox">Enter your name:</label>
+<input type="text" id="namebox">
+
+<br><br>
+
+<label for="messagebox">Enter a message:</label>
+<input type="text" id="messagebox">
+
+<br><br>
+
+<label for="colormenu">Choose a background color:</label>
+  <select id="colormenu">
+    <option value="white">White</option>
+    <option value="lightblue">Light Blue</option>
+    <option value="lightpink">Light Pink</option>
+    <option value="lightgreen">Light Green</option>
+    <option value="lavender">Lavender</option>
+  </select>
+
+<br><br>
+
+  <button onclick="updatepage()">Submit</button>
+
+<hr>
+
+<h2>To Do List</h2>
+
+<label for="todobox">Enter a to-do item:</label>
+<input type="text" id="todobox">
+
+<button onclick="addtodo()">Add To Do</button>
+
+<ol id="todolist"></ol>
+
+   <script src="script.js"></script>
+ </body>
+</html>

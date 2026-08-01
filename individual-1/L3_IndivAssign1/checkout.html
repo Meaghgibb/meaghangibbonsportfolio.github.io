@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link href='https://fonts.googleapis.com/css?family=Cambay' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <title>Checkout</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url(backg.jpg);
+            background-size: cover;
+        }
+        h1{
+            font-family: Garamond, serif;
+            font-size: 50px;
+        }
+        p{
+            font-family: 'Cambay';font-size: 18px;
+        }
+
+
+        .payment-box {
+            width: 500px;
+            margin: 50px auto;
+            padding: 25px;
+            background-color: floralwhite;
+            border: 2px solid rgb(46, 81, 134);
+            border-radius: 15px;
+        }
+
+        input[type="text"] {
+            width: 90%;
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 8px;
+        }
+
+        input[type="submit"] {
+            padding: 12px 20px;
+            border: none;
+            border-radius: 8px;
+            background-color: rgb(46, 81, 134);
+            color: white;
+            font-size: 18px;
+        }
+        .checkout-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.checkout-text {
+    flex: 1;
+}
+
+.checkout-container img {
+    margin-left: 20px;
+}
+    </style>
+</head>
+<script>
+function copyBillingInfo() {
+    if (document.getElementById("sameAsBilling").checked) {
+        document.getElementById("shippingName").value = document.getElementById("billingName").value;
+        document.getElementById("shippingAddress").value = document.getElementById("billingAddress").value;
+        document.getElementById("shippingCity").value = document.getElementById("billingCity").value;
+        document.getElementById("shippingState").value = document.getElementById("billingState").value;
+        document.getElementById("shippingZip").value = document.getElementById("billingZip").value;
+    } else {
+        document.getElementById("shippingName").value = "";
+        document.getElementById("shippingAddress").value = "";
+        document.getElementById("shippingCity").value = "";
+        document.getElementById("shippingState").value = "";
+        document.getElementById("shippingZip").value = "";
+    }
+}
+</script>
+<body>
+
+<div class="payment-box">
+
+<div class="checkout-container">
+    <div class="checkout-text">
+        <h1>Checkout</h1>
+        <p><strong>Lily of the Valley Bouquet Pin</strong></p>
+    </div>
+
+    <img src="lilval.png" alt="Lily of the Valley Bouquet Pin" width="200">
+</div>
+
+<h4>Billing Information</h4>
+
+<input type="text" id="billingName" placeholder="Full Name">
+<br><br>
+
+<input type="text" id="billingAddress" placeholder="Street Address">
+<br><br>
+
+<input type="text" id="billingCity" placeholder="City">
+<br><br>
+
+<input type="text" id="billingState" placeholder="State">
+<br><br>
+
+<input type="text" id="billingZip" placeholder="ZIP Code">
+<br><br>
+
+<label>
+    <input type="checkbox" id="sameAsBilling" onclick="copyBillingInfo()">
+    Same as billing
+</label>
+
+<br><br>
+
+<h4>Shipping Information</h4>
+
+<input type="text" id="shippingName" placeholder="Full Name">
+<br><br>
+
+<input type="text" id="shippingAddress" placeholder="Street Address">
+<br><br>
+
+<input type="text" id="shippingCity" placeholder="City">
+<br><br>
+
+<input type="text" id="shippingState" placeholder="State">
+<br><br>
+
+<input type="text" id="shippingZip" placeholder="ZIP Code">
+<br><br>
+
+<h4>Visa Card Information</h4>
+
+<input type="text" placeholder="Card Number">
+
+<br><br>
+
+<input type="text" placeholder="MM/YY">
+
+<br><br>
+
+<input type="text" placeholder="CVV">
+
+<br><br>
+
+<input type="submit" value="Submit Payment">
+
+<br><br>
+
+<a href="itemdetail1.html">Back to Product Page</a>
+
+</div>
+
+</body>
+</html>
