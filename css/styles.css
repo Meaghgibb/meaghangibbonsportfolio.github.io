@@ -241,8 +241,8 @@ h1 span {
 }
 
 .button-primary {
-  background: #2d3c5a;
-  color: var(--text);
+  background: #5786e6;
+  color: #0f1520
 }
 
 .button-secondary {
@@ -251,6 +251,7 @@ h1 span {
 }
 
 .button-primary:hover {
+  background: #3261c0
   box-shadow: 0 8px 12px rgba(109, 161, 250, 0.075);
   color: #fff;
 }
